@@ -39,3 +39,29 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+# Hi, I'm Brian 👋
+
+Staff Developer Advocate at [Snyk](https://snyk.io), where I lead AI research and benchmarking on the forward deployed team. I test AI security agents and the models inside them, publish the results, and help developers build secure software.
+
+## What I'm working on
+
+- Benchmarking AI security tools against each other on the same models
+- Standardizing how benchmarks are run and shared across teams
+- An AI penetration-testing benchmark (in progress)
+
+## Recent work
+
+- [Why the harness matters: benchmarking Evo Code Scanning Agent](https://snyk.io/blog/why-harness-matters-evo-code-scanning-agent/) (Nov 2026)
+- [Frontier models, vulnerabilities, and attacker chains](https://snyk.io/blog/frontier-models-vulnerabilities-attacker-chains/) (Oct 2026)
+- [VulnBump](https://vulnbump.com): contributed results analysis and technical review to the [paper](https://papers.cool/arxiv/2610.17374), and built the site
+- [Web Almanac security chapter](https://almanac.httparchive.org/en/2025/security): co-author 2022 and 2024, reviewer 2025
+
+## Talks and videos
+
+- [All talks](https://clarkio.com/talks), from Microsoft Build and Ignite to Code Remix
+- Recent: *Four Extension Points, One Mental Model: Rules, Skills, Hooks, and MCP in Practice* (2026)
+- [My Snyk videos](https://www.youtube.com/playlist?list=PLG8WGLcszzgUlcqUl7gYWrc3fCP1g7d6r) on AI coding tools and developer security
+
+## Find me
+
+[clarkio.com](https://clarkio.com) · [LinkedIn](https://www.linkedin.com/in/brianclarkdev) · [Twitter](https://twitter.com/_clarkio)
