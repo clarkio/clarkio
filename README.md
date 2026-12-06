@@ -10,8 +10,8 @@ Staff Developer Advocate at [Snyk](https://snyk.io), where I lead AI research an
 
 ## Recent work
 
-- [Why the harness matters: benchmarking Evo Code Scanning Agent](https://snyk.io/blog/why-harness-matters-evo-code-scanning-agent/) (Nov 2026)
-- [Frontier models, vulnerabilities, and attacker chains](https://snyk.io/blog/frontier-models-vulnerabilities-attacker-chains/) (Oct 2026)
+- [Why the Harness Matters: Early Lessons From the Evo Code Scanning Agent Preview](https://snyk.io/blog/why-harness-matters-evo-code-scanning-agent/) (Nov 2026)
+- [Frontier models found the vulnerabilities. Only the attacker found the chains.](https://snyk.io/blog/frontier-models-vulnerabilities-attacker-chains/) (Oct 2026)
 - [VulnBump](https://vulnbump.com): contributed results analysis and technical review to the [paper](https://papers.cool/arxiv/2610.17374), and built the site
 - [Web Almanac security chapter](https://almanac.httparchive.org/en/2025/security): co-author 2022 and 2024, reviewer 2025
 
